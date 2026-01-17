@@ -1,0 +1,24 @@
+{
+  "name": "shine-token",
+  "version": "1.0.0",
+  "description": "MTN SHINE Rewards Token Smart Contract",
+  "type": "module",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "yarn build:release",
+    "build:release": "node ../../node_modules/near-sdk-js/lib/cli/cli.js build src/lib.ts build/shine-token.wasm",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "near",
+    "blockchain",
+    "smart-contract",
+    "token"
+  ],
+  "author": "MTN",
+  "license": "MIT",
+  "devDependencies": {
+    "near-sdk-js": "^1.0.0",
+    "typescript": "^5.5.3"
+  }
+}
